@@ -7,7 +7,7 @@ export function PAYMENTPRUEBA({ onPaymentApproved, onPaymentReceived }) {
 
     useEffect(() => {
         // const baseURL = 'https://servidorajpp.onrender.com';
-        const baseURL = 'https://api.srv805858.hstgr.cloud';
+        const baseURL = 'https://ajppserver-serverprueba.nvtq0w.easypanel.host';
 
         
         const socket = io(baseURL, {

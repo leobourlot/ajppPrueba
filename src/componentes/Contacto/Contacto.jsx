@@ -11,7 +11,7 @@ export function Contacto() {
 
     // const baseURL = 'https://servidorajpp.eu-north-1.elasticbeanstalk.com/api/v1/publico/contacto';
     // const baseURL = 'https://servidorajpp.onrender.com/api/v1/publico/contacto';
-    const baseURL = 'https://api.srv805858.hstgr.cloud/api/v1/publico/contacto';
+    const baseURL = 'https://ajppserver-serverprueba.nvtq0w.easypanel.host/api/v1/publico/contacto';
 
 
     const [formulario, setFormulario] = useState({ nombre: '', apellido: '', email: '', telefono: '', mensaje: '' });

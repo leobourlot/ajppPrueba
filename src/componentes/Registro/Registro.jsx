@@ -11,7 +11,7 @@ import { SponsorsProp } from '../Props/sponsorsProp';
 
 export function Registro() {
     // const baseURL = 'https://servidorajpp.eu-north-1.elasticbeanstalk.com/api/v1/';
-    const baseURL = 'https://api.srv805858.hstgr.cloud/api/v1/';
+    const baseURL = 'https://ajppserver-serverprueba.nvtq0w.easypanel.host/api/v1/';
     
 
     // const baseURL = 'https://servidorajpp.onrender.com/api/v1/';

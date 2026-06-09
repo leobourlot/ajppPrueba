@@ -17,8 +17,8 @@ export function Ranking() {
         window.open(url, '_blank');
     };
 
-    // const urlRankingCompleto = 'https://ajpp.s3.eu-north-1.amazonaws.com/rankingCompleto.pdf';
-    const baseURL = 'https://api.srv805858.hstgr.cloud';
+    
+    const baseURL = 'https://ajppserver-serverprueba.nvtq0w.easypanel.host';
     const urlRankingCompleto = `${baseURL}/archivos/rankingCompleto.pdf`;
 
     const clicEnlacePdf = () => {

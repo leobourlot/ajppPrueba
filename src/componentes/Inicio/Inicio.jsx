@@ -16,7 +16,7 @@ export function Inicio() {
 
     // const url = "https://ajpp.s3.eu-north-1.amazonaws.com/proximoTorneo.png";
     // const url2 = "https://ajpp.s3.eu-north-1.amazonaws.com/proximoTorneo2.png";
-    const baseURL = 'https://api.srv805858.hstgr.cloud';
+    const baseURL = 'https://ajppserver-serverprueba.nvtq0w.easypanel.host';
 
 
     const url  = `${baseURL}/archivos/imagenTorneo.png`;

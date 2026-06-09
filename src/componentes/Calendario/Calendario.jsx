@@ -17,10 +17,8 @@ export function Calendario() {
         setSubtituloModal(subtitulo)
     };
 
-    // const imgCalendario1 = 'https://ajpp.s3.eu-north-1.amazonaws.com/calendario1.png'
-    // const imgCalendario2 = 'https://ajpp.s3.eu-north-1.amazonaws.com/calendario2.png'
-    // const imgCalendario3 = 'https://ajpp.s3.eu-north-1.amazonaws.com/calendario3.png'
-    const baseURL = 'https://api.srv805858.hstgr.cloud';
+    
+    const baseURL = 'https://ajppserver-serverprueba.nvtq0w.easypanel.host';
 
     const imgCalendario1  = `${baseURL}/archivos/calendario1.png`;
     const imgCalendario2  = `${baseURL}/archivos/calendario2.png`;

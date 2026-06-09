@@ -15,7 +15,7 @@ export function MisTorneos() {
     const { userData } = useContext(UserContext);
     // const baseURL = 'https://servidorajpp.eu-north-1.elasticbeanstalk.com';
     // const baseURL = 'https://servidorajpp.onrender.com';
-    const baseURL = 'https://api.srv805858.hstgr.cloud';
+    const baseURL = 'https://ajppserver-serverprueba.nvtq0w.easypanel.host';
 
     const navigate = useNavigate();
 

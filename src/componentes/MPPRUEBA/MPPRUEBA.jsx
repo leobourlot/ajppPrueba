@@ -9,7 +9,7 @@ export function MPPRUEBA({ idTorneo, idOrganizador, public_key }) {
     const [preferenceId, setPreferenceId] = useState(null);
 
     // const baseURL = 'https://servidorajpp.onrender.com';
-    const baseURL = 'https://api.srv805858.hstgr.cloud';
+    const baseURL = 'https://ajppserver-serverprueba.nvtq0w.easypanel.host';
 
 
     useEffect(() => {

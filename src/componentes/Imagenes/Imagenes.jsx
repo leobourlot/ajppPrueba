@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import './Imagenes.css';
-import { S3 } from 'aws-sdk';
 import { Form, Button, Card } from 'react-bootstrap';
 import axios from 'axios';
 import { SponsorsProp } from '../Props/sponsorsProp';
@@ -10,7 +9,7 @@ import { SponsorsProp } from '../Props/sponsorsProp';
 
 export function Imagenes() {
 
-    const baseURL = 'https://api.srv805858.hstgr.cloud';
+    const baseURL = 'https://ajppserver-serverprueba.nvtq0w.easypanel.host';
 
 
 
